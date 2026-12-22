@@ -1,67 +1,17 @@
-<!-- HEADER -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=0A66C2&size=28&center=true&vCenter=true&width=900&lines=Isaac+Maia;SOC+Analyst+in+Training;Digital+Forensics+%7C+Windows+Internals;Focused+on+Detection+%26+Investigation" />
-</p>
+# Isaac Maia
 
----
+Software developer based in Porto, Portugal.
 
-## 🛡️ About Me
+I build custom software and websites for local businesses: tools shaped around how each company actually works, not templates. In my spare time I do malware analysis and dig into Windows internals.
 
-Cybersecurity student 🇵🇹  
-Focused on Digital Forensics & Incident Response.  
-Building strong foundations for a future SOC role.
+**Stack:** C++, C#/.NET, web
+**Security:** reverse engineering, dynamic analysis in isolated labs, YARA and Sigma detection rules
 
+### Recent work
 
----
+- **[FAC-FATURA: ScreenConnect phishing in Portugal](https://github.com/isaacmaia26/fac-fatura-screenconnect)**: analysis of an invoice phishing campaign delivering a pre-configured ScreenConnect installer. Static and dynamic analysis, YARA and Sigma rules, IOCs.
+- Management app for a group of barbershops (bookings, staff, day-to-day operations).
 
-## 📊 GitHub Overview
+### Contact
 
-<p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=isaacmaia26&show_icons=true&theme=dark&hide_border=true&count_private=true"/>
-  <img height="160em" src="https://streak-stats.demolab.com?user=isaacmaia26&theme=dark&hide_border=true"/>
-</p>
-
----
-
-
-## 💻 Languages & Knowledge
-
-<p>
-
-![Python](https://img.shields.io/badge/Python-Automation-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-Medium_Level-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-Windows-2CA5E0?style=for-the-badge&logo=powershell&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking-TCP/IP-FF6F00?style=for-the-badge)
-
-</p>
-
----
-
-## 🛰️ Analyst Portfolio
-
-### 📘 Continuous Study
-
-- Windows Internals
-- Real-world attack reports
-- Defensive security architecture
-- SOC workflow & methodology
-
----
-
-## 🎯 Career Objective
-
-Seeking future internship opportunity in:
-
-- Security Operations Center (SOC)
-- Digital Forensics & Incident Response (DFIR)
-
-
----
-
-> Detection → Triage → Investigation → Documentation  
-
----
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
+[LinkedIn](https://www.linkedin.com/in/[o-teu-url]) · [o-teu-email]
